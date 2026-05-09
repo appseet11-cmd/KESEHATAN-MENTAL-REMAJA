@@ -1,0 +1,1415 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Materi Kesehatan Mental Remaja - Tingkat SMP</title>
+    <style>
+        /* ===== RESET & BASE ===== */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: #333;
+            line-height: 1.7;
+            min-height: 100vh;
+        }
+
+        /* ===== HEADER ===== */
+        header {
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+            color: white;
+            text-align: center;
+            padding: 50px 20px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        header::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(255,255,255,0.05) 0%, transparent 70%);
+            animation: rotate 20s linear infinite;
+        }
+
+        @keyframes rotate {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            position: relative;
+            z-index: 1;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        header .emoji-top {
+            font-size: 3em;
+            display: block;
+            margin-bottom: 15px;
+            position: relative;
+            z-index: 1;
+        }
+
+        header p {
+            font-size: 1.2em;
+            opacity: 0.9;
+            position: relative;
+            z-index: 1;
+        }
+
+        header .subtitle {
+            background: rgba(255,255,255,0.15);
+            display: inline-block;
+            padding: 8px 25px;
+            border-radius: 25px;
+            margin-top: 15px;
+            font-size: 0.95em;
+            position: relative;
+            z-index: 1;
+            backdrop-filter: blur(10px);
+        }
+
+        /* ===== NAVIGATION / TABLE OF CONTENTS ===== */
+        .toc {
+            max-width: 900px;
+            margin: 30px auto;
+            padding: 30px;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+        }
+
+        .toc h2 {
+            text-align: center;
+            color: #1a1a2e;
+            margin-bottom: 20px;
+            font-size: 1.6em;
+        }
+
+        .toc ol {
+            padding-left: 25px;
+        }
+
+        .toc ol li {
+            margin: 10px 0;
+            font-size: 1.05em;
+        }
+
+        .toc ol li a {
+            color: #4a4a8a;
+            text-decoration: none;
+            font-weight: 500;
+            transition: all 0.3s ease;
+            display: inline-block;
+            padding: 3px 0;
+        }
+
+        .toc ol li a:hover {
+            color: #764ba2;
+            transform: translateX(5px);
+        }
+
+        /* ===== MAIN CONTENT ===== */
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 0 20px 40px;
+        }
+
+        .section {
+            background: white;
+            border-radius: 20px;
+            padding: 35px;
+            margin-bottom: 30px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.12);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .section:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 15px 40px rgba(0,0,0,0.18);
+        }
+
+        .section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 5px;
+            height: 100%;
+            background: linear-gradient(180deg, #667eea, #764ba2);
+            border-radius: 20px 0 0 20px;
+        }
+
+        .section h2 {
+            color: #1a1a2e;
+            font-size: 1.6em;
+            margin-bottom: 20px;
+            padding-bottom: 12px;
+            border-bottom: 3px solid #e8e8f0;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .section h2 .icon {
+            font-size: 1.3em;
+        }
+
+        .section h3 {
+            color: #4a4a8a;
+            font-size: 1.25em;
+            margin: 25px 0 12px;
+            padding-left: 15px;
+            border-left: 4px solid #667eea;
+        }
+
+        .section p {
+            margin-bottom: 15px;
+            text-align: justify;
+            font-size: 1.02em;
+            color: #444;
+        }
+
+        .section ul, .section ol {
+            margin: 15px 0 15px 25px;
+        }
+
+        .section li {
+            margin: 8px 0;
+            font-size: 1.02em;
+            color: #444;
+        }
+
+        /* ===== SPECIAL BOXES ===== */
+        .info-box {
+            background: linear-gradient(135deg, #e8f4fd, #d1ecf9);
+            border-left: 5px solid #17a2b8;
+            border-radius: 0 12px 12px 0;
+            padding: 20px;
+            margin: 20px 0;
+        }
+
+        .info-box h4 {
+            color: #0c5460;
+            margin-bottom: 8px;
+            font-size: 1.1em;
+        }
+
+        .info-box p {
+            color: #0c5460;
+            margin-bottom: 0;
+        }
+
+        .warning-box {
+            background: linear-gradient(135deg, #fff3cd, #ffeaa7);
+            border-left: 5px solid #ffc107;
+            border-radius: 0 12px 12px 0;
+            padding: 20px;
+            margin: 20px 0;
+        }
+
+        .warning-box h4 {
+            color: #856404;
+            margin-bottom: 8px;
+            font-size: 1.1em;
+        }
+
+        .warning-box p {
+            color: #856404;
+            margin-bottom: 0;
+        }
+
+        .tip-box {
+            background: linear-gradient(135deg, #d4edda, #c3e6cb);
+            border-left: 5px solid #28a745;
+            border-radius: 0 12px 12px 0;
+            padding: 20px;
+            margin: 20px 0;
+        }
+
+        .tip-box h4 {
+            color: #155724;
+            margin-bottom: 8px;
+            font-size: 1.1em;
+        }
+
+        .tip-box p, .tip-box li {
+            color: #155724;
+        }
+
+        .quote-box {
+            background: linear-gradient(135deg, #f3e5f5, #e8d5f0);
+            border-radius: 15px;
+            padding: 25px;
+            margin: 25px 0;
+            text-align: center;
+            font-style: italic;
+            position: relative;
+        }
+
+        .quote-box::before {
+            content: '"';
+            font-size: 4em;
+            color: #9c27b0;
+            position: absolute;
+            top: -10px;
+            left: 15px;
+            font-family: Georgia, serif;
+        }
+
+        .quote-box p {
+            font-size: 1.15em;
+            color: #6a1b9a;
+            text-align: center;
+        }
+
+        .quote-box .author {
+            font-style: normal;
+            font-weight: bold;
+            margin-top: 10px;
+            font-size: 0.95em;
+        }
+
+        /* ===== CARD GRID ===== */
+        .card-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin: 20px 0;
+        }
+
+        .card {
+            background: linear-gradient(135deg, #f8f9ff, #eef0ff);
+            border-radius: 15px;
+            padding: 25px;
+            text-align: center;
+            border: 2px solid #e0e3f0;
+            transition: transform 0.3s ease, border-color 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            border-color: #667eea;
+        }
+
+        .card .card-icon {
+            font-size: 2.5em;
+            margin-bottom: 12px;
+            display: block;
+        }
+
+        .card h4 {
+            color: #1a1a2e;
+            margin-bottom: 10px;
+            font-size: 1.1em;
+        }
+
+        .card p {
+            color: #555;
+            font-size: 0.95em;
+            text-align: center;
+            margin-bottom: 0;
+        }
+
+        /* ===== TABLE ===== */
+        .table-container {
+            overflow-x: auto;
+            margin: 20px 0;
+            border-radius: 12px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.98em;
+        }
+
+        thead {
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: white;
+        }
+
+        th {
+            padding: 15px;
+            text-align: left;
+            font-weight: 600;
+        }
+
+        td {
+            padding: 12px 15px;
+            border-bottom: 1px solid #e8e8f0;
+        }
+
+        tbody tr:hover {
+            background: #f5f5ff;
+        }
+
+        tbody tr:nth-child(even) {
+            background: #fafafe;
+        }
+
+        /* ===== CHECKLIST ===== */
+        .checklist {
+            list-style: none;
+            padding-left: 0;
+            margin: 15px 0;
+        }
+
+        .checklist li {
+            padding: 8px 0 8px 35px;
+            position: relative;
+        }
+
+        .checklist li::before {
+            content: '✅';
+            position: absolute;
+            left: 0;
+            top: 8px;
+        }
+
+        /* ===== STEPS ===== */
+        .steps {
+            counter-reset: step-counter;
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .steps li {
+            counter-increment: step-counter;
+            padding: 15px 15px 15px 60px;
+            margin: 10px 0;
+            background: #f8f9ff;
+            border-radius: 12px;
+            position: relative;
+            border: 1px solid #e0e3f0;
+        }
+
+        .steps li::before {
+            content: counter(step-counter);
+            position: absolute;
+            left: 15px;
+            top: 50%;
+            transform: translateY(-50%);
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: white;
+            width: 35px;
+            height: 35px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            font-size: 1em;
+        }
+
+        /* ===== FOOTER ===== */
+        footer {
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        footer h3 {
+            font-size: 1.4em;
+            margin-bottom: 15px;
+        }
+
+        footer p {
+            opacity: 0.85;
+            margin: 8px 0;
+            font-size: 0.95em;
+        }
+
+        footer .emergency {
+            background: rgba(255,255,255,0.1);
+            display: inline-block;
+            padding: 15px 30px;
+            border-radius: 15px;
+            margin-top: 20px;
+            backdrop-filter: blur(10px);
+        }
+
+        footer .emergency h4 {
+            color: #ff6b6b;
+            font-size: 1.1em;
+            margin-bottom: 5px;
+        }
+
+        .footer-links {
+            margin-top: 20px;
+            padding-top: 20px;
+            border-top: 1px solid rgba(255,255,255,0.15);
+        }
+
+        .footer-links p {
+            font-size: 0.85em;
+            opacity: 0.6;
+        }
+
+        /* ===== RESPONSIVE ===== */
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 1.8em;
+            }
+
+            .section {
+                padding: 25px 20px;
+            }
+
+            .section h2 {
+                font-size: 1.3em;
+            }
+
+            .card-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .toc {
+                margin: 20px 15px;
+                padding: 20px;
+            }
+        }
+
+        /* ===== SCROLL BEHAVIOR ===== */
+        html {
+            scroll-behavior: smooth;
+        }
+
+        /* ===== PRINT STYLES ===== */
+        @media print {
+            body {
+                background: white;
+            }
+
+            .section {
+                box-shadow: none;
+                border: 1px solid #ddd;
+                break-inside: avoid;
+            }
+
+            header {
+                background: #1a1a2e !important;
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ==================== HEADER ==================== -->
+    <header>
+        <span class="emoji-top">🧠💚</span>
+        <h1>Kesehatan Mental Remaja</h1>
+        <p>Memahami, Menjaga, dan Merawat Kesehatan Jiwa di Usia Remaja</p>
+        <span class="subtitle">📚 Materi Bimbingan Konseling — Tingkat SMP</span>
+    </header>
+
+    <!-- ==================== TABLE OF CONTENTS ==================== -->
+    <nav class="toc">
+        <h2>📋 Daftar Isi</h2>
+        <ol>
+            <li><a href="#bab1">Apa Itu Kesehatan Mental?</a></li>
+            <li><a href="#bab2">Mengapa Kesehatan Mental Remaja Penting?</a></li>
+            <li><a href="#bab3">Perubahan yang Terjadi pada Remaja</a></li>
+            <li><a href="#bab4">Faktor yang Mempengaruhi Kesehatan Mental</a></li>
+            <li><a href="#bab5">Masalah Kesehatan Mental Umum pada Remaja</a></li>
+            <li><a href="#bab6">Tanda-tanda Gangguan Kesehatan Mental</a></li>
+            <li><a href="#bab7">Stres pada Remaja: Penyebab dan Dampak</a></li>
+            <li><a href="#bab8">Cara Menjaga Kesehatan Mental</a></li>
+            <li><a href="#bab9">Teknik Mengelola Stres dan Emosi</a></li>
+            <li><a href="#bab10">Membangun Hubungan Sehat dengan Teman Sebaya</a></li>
+            <li><a href="#bab11">Penggunaan Media Sosial yang Sehat</a></li>
+            <li><a href="#bab12">Body Shaming dan Self-Love</a></li>
+            <li><a href="#bab13">Bullying dan Dampaknya</a></li>
+            <li><a href="#bab14">Kapan Harus Mencari Bantuan?</a></li>
+            <li><a href="#bab15">Siapa yang Bisa Membantu?</a></li>
+            <li><a href="#bab16">Aktivitas dan Refleksi Diri</a></li>
+            <li><a href="#bab17">Rangkuman</a></li>
+        </ol>
+    </nav>
+
+    <!-- ==================== MAIN CONTENT ==================== -->
+    <div class="container">
+
+        <!-- ===== BAB 1 ===== -->
+        <section class="section" id="bab1">
+            <h2><span class="icon">📖</span> Bab 1: Apa Itu Kesehatan Mental?</h2>
+
+            <p>Kesehatan mental adalah keadaan sejahtera di mana seseorang menyadari kemampuannya sendiri, dapat mengatasi tekanan hidup yang normal, dapat bekerja secara produktif, dan mampu memberikan kontribusi kepada komunitasnya.</p>
+
+            <p>Menurut <strong>Organisasi Kesehatan Dunia (WHO)</strong>, kesehatan mental bukan sekadar tidak adanya gangguan jiwa, melainkan keadaan di mana individu merasa:</p>
+
+            <div class="card-grid">
+                <div class="card">
+                    <span class="card-icon">😊</span>
+                    <h4>Sejahtera Secara Emosional</h4>
+                    <p>Mampu merasakan berbagai emosi dan mengelolanya dengan baik.</p>
+                </div>
+                <div class="card">
+                    <span class="card-icon">🤝</span>
+                    <h4>Sejahtera Secara Psikologis</h4>
+                    <p>Memiliki rasa percaya diri, tujuan hidup, dan kemampuan berkembang.</p>
+                </div>
+                <div class="card">
+                    <span class="card-icon">👥</span>
+                    <h4>Sejahtera Secara Sosial</h4>
+                    <p>Mampu berinteraksi positif dengan orang lain dan lingkungan sekitar.</p>
+                </div>
+            </div>
+
+            <div class="info-box">
+                <h4>💡 Tahukah Kamu?</h4>
+                <p>Kesehatan mental sama pentingnya dengan kesehatan fisik. Seseorang bisa saja sehat secara fisik tetapi mengalami masalah kesehatan mental, dan sebaliknya.</p>
+            </div>
+
+            <p>Bayangkan tubuhmu seperti sebuah <strong>rumah</strong>. Kesehatan fisik adalah dinding, atap, dan pondasinya. Sedangkan kesehatan mental adalah suasana di dalam rumah tersebut — apakah nyaman, hangat, dan aman, atau justru penuh kekacauan dan ketidaknyamanan.</p>
+        </section>
+
+        <!-- ===== BAB 2 ===== -->
+        <section class="section" id="bab2">
+            <h2><span class="icon">❓</span> Bab 2: Mengapa Kesehatan Mental Remaja Penting?</h2>
+
+            <p>Masa remaja (usia 12–18 tahun) adalah periode <strong>emas sekaligus kritis</strong> dalam perkembangan manusia. Pada masa ini, otak masih berkembang pesat, terutama bagian yang mengatur emosi, pengambilan keputusan, dan identitas diri.</p>
+
+            <h3>🔑 Alasan Mengapa Kesehatan Mental Remaja Sangat Penting:</h3>
+            <ul>
+                <li><strong>Masa pembentukan identitas:</strong> Remaja sedang mencari jati diri dan menentukan siapa dirinya.</li>
+                <li><strong>Perkembangan otak:</strong> Otak remaja masih berkembang hingga usia 25 tahun, terutama bagian prefrontal cortex yang mengatur pengambilan keputusan.</li>
+                <li><strong>Pengaruh jangka panjang:</strong> Masalah kesehatan mental yang tidak ditangani di masa remaja dapat berlanjut hingga dewasa.</li>
+                <li><strong>Pengaruh terhadap prestasi:</strong> Kesehatan mental yang baik mendukung prestasi akademik dan non-akademik.</li>
+                <li><strong>Kualitas hubungan:</strong> Kesehatan mental memengaruhi cara remaja berinteraksi dengan teman, keluarga, dan lingkungan.</li>
+                <li><strong>Pencegahan perilaku berisiko:</strong> Remaja dengan kesehatan mental yang baik cenderung menghindari perilaku berisiko seperti bullying, penyalahgunaan zat, dan kekerasan.</li>
+            </ul>
+
+            <div class="quote-box">
+                <p>"Investasi terbaik yang bisa kita berikan kepada remaja adalah perhatian pada kesehatan mental mereka."</p>
+                <p class="author">— UNICEF</p>
+            </div>
+        </section>
+
+        <!-- ===== BAB 3 ===== -->
+        <section class="section" id="bab3">
+            <h2><span class="icon">🌱</span> Bab 3: Perubahan yang Terjadi pada Remaja</h2>
+
+            <p>Memasusi usia SMP, kamu akan mengalami berbagai perubahan besar. Ini adalah hal yang <strong>normal dan alami</strong>.</p>
+
+            <h3>🔬 Perubahan Fisik</h3>
+            <ul>
+                <li>Pertumbuhan tinggi dan berat badan yang cepat (growth spurt)</li>
+                <li>Perubahan suara (pada laki-laki)</li>
+                <li>Tumbuhnya rambut di area tertentu</li>
+                <li>Perubahan bentuk tubuh</li>
+                <li>Munculnya jerawat</li>
+                <li>Perubahan hormon yang memengaruhi suasana hati</li>
+            </ul>
+
+            <h3>🧠 Perubahan Emosional & Psikologis</h3>
+            <ul>
+                <li>Emosi yang lebih intens dan cepat berubah (mood swing)</li>
+                <li>Mulai ingin mandiri dan bebas dari orang tua</li>
+                <li>Lebih peduli dengan pendapat teman sebaya</li>
+                <li>Mulai tertarik pada lawan jenis</li>
+                <li>Merasa bingung tentang identitas diri</li>
+                <li>Ingin diterima dan diakui oleh lingkungan</li>
+            </ul>
+
+            <h3>🤔 Perubahan Kognitif (Cara Berpikir)</h3>
+            <ul>
+                <li>Mampu berpikir abstrak dan hipotetis</li>
+                <li>Mulai mempertanyakan aturan dan norma</li>
+                <li>Mengembangkan kemampuan berpikir kritis</li>
+                <li>Mulai memikirkan masa depan</li>
+                <li>Lebih aware terhadap diri sendiri (self-conscious)</li>
+            </ul>
+
+            <div class="tip-box">
+                <h4>✅ Ingat!</h4>
+                <p>Semua perubahan ini adalah bagian normal dari pertumbuhan. Tidak ada yang "salah" dengan dirimu. Setiap orang mengalaminya, meskipun dengan kecepatan dan cara yang berbeda.</p>
+            </div>
+        </section>
+
+        <!-- ===== BAB 4 ===== -->
+        <section class="section" id="bab4">
+            <h2><span class="icon">🔍</span> Bab 4: Faktor yang Mempengaruhi Kesehatan Mental</h2>
+
+            <p>Kesehatan mental remaja dipengaruhi oleh berbagai faktor yang saling berkaitan. Faktor-faktor ini bisa menjadi <strong>pelindung</strong> (mendukung kesehatan mental) atau <strong>risiko</strong> (mengganggu kesehatan mental).</p>
+
+            <h3>🏠 Faktor Keluarga</h3>
+            <ul>
+                <li><strong>Pelindung:</strong> Keluarga yang hangat, suportif, dan komunikatif</li>
+                <li><strong>Risiko:</strong> Konflik keluarga, perceraian, kekerasan dalam rumah tangga, kurang perhatian orang tua</li>
+            </ul>
+
+            <h3>🏫 Faktor Sekolah</h3>
+            <ul>
+                <li><strong>Pelindung:</strong> Lingkungan sekolah yang aman, guru yang mendukung, kegiatan ekstrakurikuler</li>
+                <li><strong>Risiko:</strong> Tekanan akademik berlebihan, bullying, hubungan buruk dengan guru/teman</li>
+            </ul>
+
+            <h3>👥 Faktor Teman Sebaya</h3>
+            <ul>
+                <li><strong>Pelindung:</strong> Pertemanan yang positif, saling mendukung, dan menghargai</li>
+                <li><strong>Risiko:</strong> Peer pressure negatif, toxic friendship, pengucilan</li>
+            </ul>
+
+            <h3>📱 Faktor Media Sosial & Teknologi</h3>
+            <ul>
+                <li><strong>Pelindung:</strong> Penggunaan media sosial yang bijak dan terbatas</li>
+                <li><strong>Risiko:</strong> Kecanduan gadget, cyberbullying, perbandingan sosial berlebihan</li>
+            </ul>
+
+            <h3>🧬 Faktor Biologis & Genetik</h3>
+            <ul>
+                <li>Riwayat gangguan mental dalam keluarga</li>
+                <li>Ketidakseimbangan zat kimia di otak</li>
+                <li>Perubahan hormon selama masa pubertas</li>
+            </ul>
+
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Faktor</th>
+                            <th>Pelindung (Positif)</th>
+                            <th>Risiko (Negatif)</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Keluarga</strong></td>
+                            <td>Komunikasi terbuka, kasih sayang</td>
+                            <td>Konflik, kekerasan, kurang perhatian</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Sekolah</strong></td>
+                            <td>Lingkungan aman, guru suportif</td>
+                            <td>Bullying, tekanan akademik</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Teman</strong></td>
+                            <td>Teman yang positif & suportif</td>
+                            <td>Peer pressure negatif</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Media Sosial</strong></td>
+                            <td>Penggunaan bijak & terbatas</td>
+                            <td>Kecanduan, cyberbullying</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Diri Sendiri</strong></td>
+                            <td>Resiliensi, self-esteem baik</td>
+                            <td>Perfeksionisme, self-criticism</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- ===== BAB 5 ===== -->
+        <section class="section" id="bab5">
+            <h2><span class="icon">⚠️</span> Bab 5: Masalah Kesehatan Mental Umum pada Remaja</h2>
+
+            <p>Berikut adalah beberapa masalah kesehatan mental yang sering dialami oleh remaja seusiamu:</p>
+
+            <h3>😰 1. Stres dan Kecemasan (Anxiety)</h3>
+            <p>Rasa cemas yang berlebihan terhadap berbagai hal seperti ujian, penampilan, pertemanan, atau masa depan. Jika tidak dikelola, bisa berkembang menjadi gangguan kecemasan.</p>
+            <ul>
+                <li>Sering merasa khawatir tanpa alasan jelas</li>
+                <li>Sulit tidur karena pikiran yang terus berputar</li>
+                <li>Mengalami gejala fisik seperti jantung berdebar, sakit perut, atau sakit kepala</li>
+            </ul>
+
+            <h3>😢 2. Depresi</h3>
+            <p>Bukan sekadar "sedih biasa", depresi adalah perasaan sedih yang mendalam dan berlangsung lama (lebih dari 2 minggu) yang memengaruhi aktivitas sehari-hari.</p>
+            <ul>
+                <li>Merasa sedih, hampa, atau putus asa terus-menerus</li>
+                <li>Kehilangan minat pada kegiatan yang dulunya disukai</li>
+                <li>Perubahan nafsu makan dan pola tidur</li>
+                <li>Merasa tidak berharga atau bersalah</li>
+                <li>Sulit berkonsentrasi</li>
+            </ul>
+
+            <h3>🎭 3. Gangguan Makan (Eating Disorder)</h3>
+            <p>Hubungan tidak sehat dengan makanan dan citra tubuh, sering dipicu oleh tekanan sosial dan media.</p>
+            <ul>
+                <li><strong>Anorexia:</strong> Membatasi makan secara ekstrem karena takut gemuk</li>
+                <li><strong>Bulimia:</strong> Makan berlebihan lalu memuntahkan kembali</li>
+                <li><strong>Binge Eating:</strong> Makan berlebihan secara kompulsif</li>
+            </ul>
+
+            <h3>📱 4. Kecanduan Teknologi & Media Sosial</h3>
+            <p>Ketergantungan berlebihan pada gadget dan media sosial yang mengganggu kehidupan sehari-hari.</p>
+            <ul>
+                <li>Merasa gelisah jika tidak memegang HP</li>
+                <li>Mengabaikan tugas dan hubungan nyata</li>
+                <li>Waktu screen time berlebihan</li>
+            </ul>
+
+            <h3>🤕 5. Self-Harm (Melukai Diri Sendiri)</h3>
+            <p>Perilaku menyakiti diri sendiri sebagai cara mengatasi emosi yang overwhelming. Ini adalah tanda bahwa seseorang membutuhkan bantuan.</p>
+
+            <div class="warning-box">
+                <h4>⚠️ Penting untuk Diingat!</h4>
+                <p>Mengalami salah satu dari masalah di atas <strong>bukan berarti kamu lemah atau abnormal</strong>. Ini adalah bagian dari tantangan hidup yang bisa dihadapi dengan bantuan yang tepat. Jangan malu untuk meminta bantuan!</p>
+            </div>
+        </section>
+
+        <!-- ===== BAB 6 ===== -->
+        <section class="section" id="bab6">
+            <h2><span class="icon">🚨</span> Bab 6: Tanda-tanda Gangguan Kesehatan Mental</h2>
+
+            <p>Penting untuk mengenali tanda-tanda bahwa dirimu atau temanmu mungkin sedang mengalami masalah kesehatan mental. Berikut tanda-tanda yang perlu diwaspadai:</p>
+
+            <h3>🔴 Tanda Emosional</h3>
+            <ul>
+                <li>Sedih atau murung berlangsung lebih dari 2 minggu</li>
+                <li>Perubahan suasana hati yang drastis</li>
+                <li>Merasa cemas atau khawatir berlebihan</li>
+                <li>Mudah marah atau tersinggung</li>
+                <li>Merasa hampa atau mati rasa secara emosional</li>
+            </ul>
+
+            <h3>🔴 Tanda Perilaku</h3>
+            <ul>
+                <li>Menarik diri dari teman dan aktivitas sosial</li>
+                <li>Penurunan prestasi sekolah secara drastis</li>
+                <li>Perubahan pola makan dan tidur yang signifikan</li>
+                <li>Menghindari situasi yang sebelumnya biasa dihadapi</li>
+                <li>Perilaku berisiko atau merusak</li>
+                <li>Melukai diri sendiri</li>
+            </ul>
+
+            <h3>🔴 Tanda Fisik</h3>
+            <ul>
+                <li>Sakit kepala atau sakit perut berulang tanpa penyebab medis jelas</li>
+                <li>Kelelahan terus-menerus</li>
+                <li>Perubahan berat badan drastis</li>
+                <li>Gangguan tidur (insomnia atau tidur berlebihan)</li>
+            </ul>
+
+            <h3>🔴 Tanda Pikiran</h3>
+            <ul>
+                <li>Sulit berkonsentrasi atau mengingat</li>
+                <li>Pikiran negatif tentang diri sendiri</li>
+                <li>Merasa tidak berharga atau putus asa</li>
+                <li>Pikiran tentang menyakiti diri sendiri atau bunuh diri</li>
+            </ul>
+
+            <div class="info-box">
+                <h4>💡 Ingat!</h4>
+                <p>Satu atau dua tanda di atas tidak selalu berarti ada gangguan mental. Namun, jika tanda-tanda ini berlangsung lama (lebih dari 2 minggu) dan mengganggu kehidupan sehari-hari, segera cari bantuan.</p>
+            </div>
+        </section>
+
+        <!-- ===== BAB 7 ===== -->
+        <section class="section" id="bab7">
+            <h2><span class="icon">😓</span> Bab 7: Stres pada Remaja — Penyebab dan Dampak</h2>
+
+            <h3>Apa Itu Stres?</h3>
+            <p>Stres adalah respons alami tubuh terhadap tuntutan atau tekanan. Dalam jumlah kecil, stres bisa <strong>bermanfaat</strong> (misalnya memotivasi belajar untuk ujian). Namun, stres yang berlebihan dan berlangsung lama bisa <strong>berbahaya</strong>.</p>
+
+            <h3>🎯 Penyebab Stres pada Remaja SMP</h3>
+            <div class="card-grid">
+                <div class="card">
+                    <span class="card-icon">📝</span>
+                    <h4>Akademik</h4>
+                    <p>Tugas menumpuk, ujian, tekanan untuk berprestasi, ekspektasi orang tua.</p>
+                </div>
+                <div class="card">
+                    <span class="card-icon">👫</span>
+                    <h4>Pertemanan</h4>
+                    <p>Konflik dengan teman, merasa tidak diterima, drama pertemanan, peer pressure.</p>
+                </div>
+                <div class="card">
+                    <span class="card-icon">🏠</span>
+                    <h4>Keluarga</h4>
+                    <p>Konflik orang tua, perceraian, masalah ekonomi, kurang perhatian.</p>
+                </div>
+                <div class="card">
+                    <span class="card-icon">🪞</span>
+                    <h4>Citra Tubuh</h4>
+                    <p>Ketidakpuasan terhadap penampilan, perbandingan dengan orang lain.</p>
+                </div>
+                <div class="card">
+                    <span class="card-icon">📱</span>
+                    <h4>Media Sosial</h4>
+                    <p>FOMO, perbandingan sosial, cyberbullying, informasi berlebihan.</p>
+                </div>
+                <div class="card">
+                    <span class="card-icon">🔮</span>
+                    <h4>Masa Depan</h4>
+                    <p>Kecemasan tentang SMA, karir, ketidakpastian.</p>
+                </div>
+            </div>
+
+            <h3>⚡ Dampak Stres yang Tidak Dikelola</h3>
+            <ul>
+                <li><strong>Fisik:</strong> Sakit kepala, sakit perut, gangguan tidur, daya tahan tubuh menurun</li>
+                <li><strong>Emosional:</strong> Mudah marah, cemas, sedih, mood swing</li>
+                <li><strong>Kognitif:</strong> Sulit konsentrasi, daya ingat menurun, sulit mengambil keputusan</li>
+                <li><strong>Perilaku:</strong> Menarik diri, makan berlebihan atau tidak makan, procrastination, agresif</li>
+                <li><strong>Akademik:</strong> Penurunan nilai, tidak semangat belajar, absen sekolah</li>
+                <li><strong>Sosial:</strong> Konflik dengan teman dan keluarga, isolasi sosial</li>
+            </ul>
+
+            <div class="tip-box">
+                <h4>✅ Stres Bisa Dikelola!</h4>
+                <p>Kamu tidak harus menghilangkan stres sepenuhnya. Yang penting adalah belajar <strong>mengelola</strong> stres dengan cara-cara yang sehat. Baca Bab 9 untuk tekniknya!</p>
+            </div>
+        </section>
+
+        <!-- ===== BAB 8 ===== -->
+        <section class="section" id="bab8">
+            <h2><span class="icon">💪</span> Bab 8: Cara Menjaga Kesehatan Mental</h2>
+
+            <p>Kesehatan mental perlu dijaga setiap hari, seperti kita menyikat gigi atau mandi. Berikut adalah cara-cara untuk menjaga kesehatan mental:</p>
+
+            <h3>🏃 1. Olahraga Teratur</h3>
+            <p>Olahraga melepaskan endorfin (hormon bahagia) di otak. Cukup 30 menit sehari, seperti jalan kaki, berlari, berenang, atau bermain olahraga favorit.</p>
+
+            <h3>🥗 2. Makan Bergizi Seimbang</h3>
+            <p>Asupan nutrisi memengaruhi kesehatan mental. Perbanyak buah, sayur, protein, dan omega-3. Kurangi makanan olahan dan gula berlebihan.</p>
+
+            <h3>😴 3. Tidur Cukup</h3>
+            <p>Remaja membutuhkan <strong>8–10 jam tidur</strong> setiap malam. Kurang tidur dapat meningkatkan stres, menurunkan mood, dan mengganggu konsentrasi.</p>
+
+            <h3>🧘 4. Luangkan Waktu untuk Diri Sendiri</h3>
+            <p>Sediakan waktu minimal 15–30 menit per hari untuk melakukan hal yang kamu nikmati: membaca, menggambar, mendengarkan musik, atau sekadar merenung.</p>
+
+            <h3>💬 5. Jaga Komunikasi dengan Orang Terdekat</h3>
+            <p>Ceritakan perasaanmu kepada orang yang kamu percaya — orang tua, saudara, guru BK, atau teman dekat. Menyimpan perasaan sendiri justru bisa memperburuk kondisi.</p>
+
+            <h3>🎨 6. Ekspresikan Diri</h3>
+            <p>Temukan cara kreatif untuk mengekspresikan perasaan: menulis jurnal, menggambar, bermusik, menari, atau berkebun.</p>
+
+            <h3>🙏 7. Berlatih Syukur (Gratitude)</h3>
+            <p>Setiap hari, tuliskan 3 hal yang kamu syukuri. Penelitian menunjukkan bahwa praktik gratitude meningkatkan kebahagiaan dan mengurangi stres.</p>
+
+            <h3>📵 8. Batasi Screen Time</h3>
+            <p>Tetapkan batasan penggunaan gadget. Cobalah "digital detox" beberapa jam sebelum tidur. Ganti waktu screen time dengan aktivitas offline.</p>
+
+            <div class="quote-box">
+                <p>"Merawat kesehatan mental bukan tanda kelemahan, melainkan tanda keberanian."</p>
+                <p class="author">— Anonim</p>
+            </div>
+        </section>
+
+        <!-- ===== BAB 9 ===== -->
+        <section class="section" id="bab9">
+            <h2><span class="icon">🧘</span> Bab 9: Teknik Mengelola Stres dan Emosi</h2>
+
+            <p>Berikut adalah teknik-teknik praktis yang bisa kamu lakukan kapan saja untuk mengelola stres dan emosi:</p>
+
+            <h3>🫁 1. Teknik Pernapasan 4-7-8</h3>
+            <ol class="steps">
+                <li><strong>Tarik napas</strong> perlahan melalui hidung selama <strong>4 detik</strong></li>
+                <li><strong>Tahan napas</strong> selama <strong>7 detik</strong></li>
+                <li><strong>Hembuskan napas</strong> perlahan melalui mulut selama <strong>8 detik</strong></li>
+                <li><strong>Ulangi</strong> sebanyak 3–4 kali</li>
+            </ol>
+
+            <h3>🌍 2. Teknik Grounding 5-4-3-2-1</h3>
+            <p>Teknik ini membantu kamu kembali ke momen saat ini (mindfulness) ketika merasa cemas atau overwhelmed:</p>
+            <ol class="steps">
+                <li>👀 Sebutkan <strong>5 hal</strong> yang bisa kamu <strong>lihat</strong></li>
+                <li>✋ Sebutkan <strong>4 hal</strong> yang bisa kamu <strong>sentuh</strong></li>
+                <li>👂 Sebutkan <strong>3 hal</strong> yang bisa kamu <strong>dengar</strong></li>
+                <li>👃 Sebutkan <strong>2 hal</strong> yang bisa kamu <strong>cium</strong></li>
+                <li>👅 Sebutkan <strong>1 hal</strong> yang bisa kamu <strong>rasakan (lidah)</strong></li>
+            </ol>
+
+            <h3>📝 3. Menulis Jurnal (Journaling)</h3>
+            <p>Tuliskan perasaan, pikiran, dan pengalamanmu di buku harian. Ini membantu:</p>
+            <ul>
+                <li>Memahami emosi dengan lebih baik</li>
+                <li>Mengidentifikasi pemicu stres</li>
+                <li>Melepaskan emosi yang terpendam</li>
+                <li>Melihat pola pikir yang perlu diubah</li>
+            </ul>
+
+            <h3>🧊 4. Teknik STOP</h3>
+            <ol class="steps">
+                <li><strong>S — Stop:</strong> Berhenti sejenak dari apa yang sedang kamu lakukan</li>
+                <li><strong>T — Take a breath:</strong> Tarik napas dalam-dalam</li>
+                <li><strong>O — Observe:</strong> Amati apa yang kamu rasakan, pikirkan, dan alami saat ini</li>
+                <li><strong>P — Proceed:</strong> Lanjutkan dengan respons yang lebih bijak</li>
+            </ol>
+
+            <h3>💭 5. Cognitive Reframing (Mengubah Pola Pikir)</h3>
+            <p>Ubah pikiran negatif menjadi lebih realistis dan positif:</p>
+
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>❌ Pikiran Negatif</th>
+                            <th>✅ Pikiran yang Lebih Realistis</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>"Aku pasti gagal ujian ini."</td>
+                            <td>"Aku sudah belajar. Aku akan berusaha sebisa mungkin."</td>
+                        </tr>
+                        <tr>
+                            <td>"Tidak ada yang menyukaiku."</td>
+                            <td>"Mungkin belum semua orang mengenalku. Aku punya teman yang baik."</td>
+                        </tr>
+                        <tr>
+                            <td>"Aku tidak cukup baik."</td>
+                            <td>"Aku punya kelebihan dan kekurangan. Itu manusiawi."</td>
+                        </tr>
+                        <tr>
+                            <td>"Semuanya berantakan."</td>
+                            <td>"Aku bisa menyelesaikan satu masalah pada satu waktu."</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h3>🎵 6. Relaksasi melalui Musik dan Aktivitas Kreatif</h3>
+            <ul>
+                <li>Dengarkan musik yang menenangkan atau yang kamu sukai</li>
+                <li>Lakukan hobi yang membuatmu bahagia</li>
+                <li>Cobalah meditasi singkat (5–10 menit)</li>
+                <li>Lakukan peregangan ringan atau yoga</li>
+            </ul>
+
+            <div class="tip-box">
+                <h4>✅ Tips Tambahan</h4>
+                <p>Pilih 2–3 teknik yang paling cocok untukmu dan latih secara rutin. Kamu tidak perlu menguasai semua teknik sekaligus. Yang penting adalah konsisten!</p>
+            </div>
+        </section>
+
+        <!-- ===== BAB 10 ===== -->
+        <section class="section" id="bab10">
+            <h2><span class="icon">🤝</span> Bab 10: Membangun Hubungan Sehat dengan Teman Sebaya</h2>
+
+            <p>Pertemanan di masa SMP sangat penting, tapi tidak semua pertemanan itu sehat. Berikut panduan membangun hubungan yang positif:</p>
+
+            <h3>✅ Ciri-ciri Pertemanan Sehat</h3>
+            <ul class="checklist">
+                <li>Saling menghargai dan mendukung satu sama lain</li>
+                <li>Bisa menjadi diri sendiri tanpa takut dihakimi</li>
+                <li>Saling mendengarkan dan memahami</li>
+                <li>Bisa menyelesaikan konflik dengan baik</li>
+                <li>Tidak saling memaksa atau mengontrol</li>
+                <li>Merasa senang dan nyaman saat bersama</li>
+                <li>Saling memotivasi untuk menjadi lebih baik</li>
+            </ul>
+
+            <h3>🚩 Ciri-ciri Pertemanan Tidak Sehat (Toxic)</h3>
+            <ul>
+                <li>Sering merasa tidak nyaman atau cemas saat bersama mereka</li>
+                <li>Teman memaksa kamu melakukan hal yang tidak ingin kamu lakukan</li>
+                <li>Sering di kritik, direndahkan, atau diolok-olok</li>
+                <li>Teman membuatmu merasa tidak cukup baik</li>
+                <li>Hubungan satu arah — kamu selalu memberi, mereka selalu menerima</li>
+                <li>Merasa harus mengubah diri agar diterima</li>
+            </ul>
+
+            <h3>🗣️ Cara Menghadapi Peer Pressure (Tekanan Teman Sebaya)</h3>
+            <ol class="steps">
+                <li><strong>Kenali nilai dirimu:</strong> Pahami apa yang penting bagimu dan apa batasanmu</li>
+                <li><strong>Belajar berkata "TIDAK":</strong> Kamu punya hak untuk menolak hal yang tidak sesuai dengan nilaimu</li>
+                <li><strong>Cari teman yang mendukung:</strong> Bergaullah dengan orang-orang yang menghargaimu apa adanya</li>
+                <li><strong>Beri alasan jika perlu:</strong> "Aku nyaman nggak ikut, tapi tetap senang sama kalian"</li>
+                <li><strong>Minta bantuan orang dewasa:</strong> Jika tekanan terlalu berat, bicarakan dengan orang tua atau guru BK</li>
+            </ol>
+
+            <div class="info-box">
+                <h4>💡 Ingat!</h4>
+                <p>Teman yang baik tidak akan memaksa kamu melakukan sesuatu yang membuatmu tidak nyaman. Jika seseorang benar-benar temanmu, mereka akan menghargai keputusanmu.</p>
+            </div>
+        </section>
+
+        <!-- ===== BAB 11 ===== -->
+        <section class="section" id="bab11">
+            <h2><span class="icon">📱</span> Bab 11: Penggunaan Media Sosial yang Sehat</h2>
+
+            <p>Media sosial adalah bagian dari kehidupan remaja saat ini. Namun, penggunaannya perlu bijak agar tidak mengganggu kesehatan mental.</p>
+
+            <h3>⚠️ Dampak Negatif Media Sosial</h3>
+            <ul>
+                <li><strong>Perbandingan sosial:</strong> Membandingkan kehidupan sendiri dengan "highlight" orang lain</li>
+                <li><strong>FOMO (Fear of Missing Out):</strong> Merasa takut ketinggalan tren atau kegiatan</li>
+                <li><strong>Cyberbullying:</strong> Perundungan melalui media sosial</li>
+                <li><strong>Gangguan tidur:</strong> Menggunakan HP sebelum tidur mengganggu kualitas tidur</li>
+                <li><strong>Kecanduan:</strong> Sulit berhenti scrolling meski sudah tahu dampaknya</li>
+                <li><strong>Citra tubuh negatif:</strong> Terpapar standar kecantikan yang tidak realistis</li>
+            </ul>
+
+            <h3>✅ Tips Menggunakan Media Sosial Secara Sehat</h3>
+            <ul class="checklist">
+                <li>Batasi waktu penggunaan (maksimal 2 jam per hari untuk hiburan)</li>
+                <li>Jangan gunakan HP 1 jam sebelum tidur</li>
+                <li>Unfollow atau mute akun yang membuatmu merasa buruk tentang diri sendiri</li>
+                <li>Ingat bahwa media sosial adalah "highlight reel", bukan kenyataan utuh</li>
+                <li>Jangan bagikan informasi pribadi (alamat, nomor telepon, password)</li>
+                <li>Pikirkan 3 kali sebelum memposting sesuatu</li>
+                <li>Luangkan lebih banyak waktu untuk aktivitas offline</li>
+                <li>Jadilah netizen yang baik — jangan menyebarkan hate speech atau berita bohong</li>
+                <li>Gunakan fitur screen time untuk memantau penggunaan</li>
+                <li>Prioritaskan interaksi tatap muka daripada interaksi online</li>
+            </ul>
+
+            <div class="warning-box">
+                <h4>⚠️ Tanda-tanda Kamu Terlalu Sering di Media Sosial</h4>
+                <p>Kecemasan saat tidak bisa cek HP, mood yang buruk setelah scrolling, waktu tidur berkurang karena HP, dan mengabaikan tugas atau hubungan nyata. Jika kamu mengalaminya, saatnya mengurangi screen time.</p>
+            </div>
+        </section>
+
+        <!-- ===== BAB 12 ===== -->
+        <section class="section" id="bab12">
+            <h2><span class="icon">💖</span> Bab 12: Body Shaming dan Self-Love</h2>
+
+            <h3>🚫 Apa Itu Body Shaming?</h3>
+            <p>Body shaming adalah tindakan mengomentari, mengkritik, atau mempermalukan seseorang berdasarkan penampilan atau bentuk tubuhnya. Ini bisa terjadi secara langsung maupun melalui media sosial.</p>
+
+            <p><strong>Contoh body shaming:</strong></p>
+            <ul>
+                <li>"Kamu kok gemukan sih?"</li>
+                <li>"Kurus banget, makan dong!"</li>
+                <li>Mengolok-olok warna kulit, bentuk hidung, tinggi badan, dll.</li>
+                <li>Memberikan label berdasarkan penampilan fisik</li>
+            </ul>
+
+            <h3>💔 Dampak Body Shaming</h3>
+            <ul>
+                <li>Rasa tidak percaya diri dan rendah diri</li>
+                <li>Gangguan makan (eating disorder)</li>
+                <li>Depresi dan kecemasan</li>
+                <li>Isolasi sosial</li>
+                <li>Melukai diri sendiri</li>
+            </ul>
+
+            <h3>💖 Apa Itu Self-Love?</h3>
+            <p>Self-love adalah menerima dan mencintai diri sendiri apa adanya, termasuk kelebihan dan kekurangan. Ini bukan berarti sombong atau narsis, melainkan <strong>menghargai diri sendiri sebagai manusia yang berharga</strong>.</p>
+
+            <h3>🌟 Cara Membangun Self-Love</h3>
+            <ol class="steps">
+                <li><strong>Berhenti membandingkan diri:</strong> Setiap orang unik dengan keindahannya masing-masing</li>
+                <li><strong>Bicara positif pada diri sendiri:</strong> Ganti "Aku jelek" dengan "Aku cantik/cantik dengan cara unikku"</li>
+                <li><strong>Fokus pada kekuatanmu:</strong> Apa yang bisa kamu lakukan? Apa kelebihanmu?</li>
+                <li><strong>Rawat tubuhmu:</strong> Makan bergizi, olahraga, tidur cukup — bukan untuk mengubah penampilan, tapi untuk kesehatan</li>
+                <li><strong>Jauhi orang yang membuatmu merasa buruk tentang tubuhmu</strong></li>
+                <li><strong>Ikuti akun-akun yang mempromosikan body positivity</strong></li>
+                <li><strong>Ingat:</strong> Nilai dirimu tidak ditentukan oleh penampilan fisik</li>
+            </ol>
+
+            <div class="quote-box">
+                <p>"Kamu tidak perlu sempurna untuk menjadi luar biasa. Kamu sudah cukup apa adanya."</p>
+                <p class="author">— Anonim</p>
+            </div>
+        </section>
+
+        <!-- ===== BAB 13 ===== -->
+        <section class="section" id="bab13">
+            <h2><span class="icon">🛑</span> Bab 13: Bullying dan Dampaknya terhadap Kesehatan Mental</h2>
+
+            <h3>Apa Itu Bullying?</h3>
+            <p>Bullying (perundungan) adalah perilaku agresif yang dilakukan secara berulang oleh seseorang atau kelompok terhadap orang yang lebih lemah, dengan tujuan menyakiti atau mengintimidasi.</p>
+
+            <h3>📋 Jenis-jenis Bullying</h3>
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Jenis</th>
+                            <th>Contoh</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Fisik</strong></td>
+                            <td>Memukul, mendorong, menendang, merusak barang</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Verbal</strong></td>
+                            <td>Mengejek, mengolok-olok, mengancam, memberi julukan buruk</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Sosial/Relasional</strong></td>
+                            <td>Mengucilkan, menyebarkan gosip, memanipulasi pertemanan</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Cyberbullying</strong></td>
+                            <td>Perundungan melalui media sosial, pesan teks, atau platform online</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h3>💔 Dampak Bullying terhadap Kesehatan Mental</h3>
+            <ul>
+                <li>Depresi dan kecemasan</li>
+                <li>Rasa percaya diri rendah</li>
+                <li>Kesulitan tidur dan mimpi buruk</li>
+                <li>Menurunnya prestasi akademik</li>
+                <li>Menarik diri dari pergaulan</li>
+                <li>Munculnya pikiran untuk melukai diri sendiri</li>
+                <li>Penggunaan zat terlarang sebagai pelarian</li>
+            </ul>
+
+            <h3>🛡️ Apa yang Harus Dilakukan Jika Mengalami Bullying?</h3>
+            <ol class="steps">
+                <li><strong>Jangan diam:</strong> Ceritakan kepada orang dewasa yang kamu percaya (orang tua, guru BK, wali kelas)</li>
+                <li><strong>Jangan melawan dengan kekerasan:</strong> Ini bisa memperburuk situasi</li>
+                <li><strong>Simpan bukti:</strong> Untuk cyberbullying, screenshot percakapan atau postingan</li>
+                <li><strong>Blokir pelaku:</strong> Di media sosial, gunakan fitur blok dan lapor</li>
+                <li><strong>Tetap bersama teman:</strong> Pelaku bullying cenderung menargetkan orang yang sendirian</li>
+                <li><strong>Ingat:</strong> Bullying bukan salahmu. Kamu tidak layak diperlakukan seperti itu.</li>
+            </ol>
+
+            <h3>🤝 Apa yang Harus Dilakukan Jika Melihat Bullying?</h3>
+            <ul>
+                <li>Jangan ikut-ikutan atau menjadi penonton yang diam</li>
+                <li>Dukung korban — tunjukkan bahwa kamu peduli</li>
+                <li>Laporkan kepada guru atau orang dewasa</li>
+                <li>Jika aman, tegaskan bahwa perilaku bullying tidak bisa diterima</li>
+                <li>Jadilah <strong>upstander</strong>, bukan <strong>bystander</strong></li>
+            </ul>
+
+            <div class="warning-box">
+                <h4>⚠️ Ingat!</h4>
+                <p>Bullying bukan bercanda. Jika seseorang merasa tersakiti, itu bukan lelucon. Setiap orang berhak merasa aman di sekolah.</p>
+            </div>
+        </section>
+
+        <!-- ===== BAB 14 ===== -->
+        <section class="section" id="bab14">
+            <h2><span class="icon">🆘</span> Bab 14: Kapan Harus Mencari Bantuan?</h2>
+
+            <p>Mencari bantuan adalah tanda <strong>keberanian</strong>, bukan kelemahan. Berikut adalah tanda-tanda bahwa kamu atau temanmu perlu mencari bantuan profesional:</p>
+
+            <ul>
+                <li>Perasaan sedih, cemas, atau hampa yang berlangsung lebih dari <strong>2 minggu</strong></li>
+                <li>Kesulitan menjalani aktivitas sehari-hari (sekolah, bergaul, makan, tidur)</li>
+                <li>Muncul pikiran untuk <strong>menyakiti diri sendiri</strong> atau <strong>bunuh diri</strong></li>
+                <li>Perubahan perilaku yang drastis dan mengkhawatirkan</li>
+                <li>Mengalami trauma atau kejadian menyakitkan yang sulit dilupakan</li>
+                <li>Mengalami bullying yang berkelanjutan</li>
+                <li>Menggunakan zat terlarang atau alkohol untuk mengatasi masalah</li>
+                <li>Merasa sendirian dan tidak ada yang mengerti</li>
+                <li>Gangguan makan yang mengganggu kesehatan</li>
+                <li>Serangan panik (panic attack) yang berulang</li>
+            </ul>
+
+            <div class="quote-box">
+                <p>"Meminta bantuan bukan berarti kamu lemah. Itu berarti kamu cukup kuat untuk mengakui bahwa kamu tidak bisa melakukannya sendirian."</p>
+                <p class="author">— Anonim</p>
+            </div>
+        </section>
+
+        <!-- ===== BAB 15 ===== -->
+        <section class="section" id="bab15">
+            <h2><span class="icon">🏥</span> Bab 15: Siapa yang Bisa Membantu?</h2>
+
+            <p>Kamu tidak sendirian. Ada banyak orang dan layanan yang siap membantu:</p>
+
+            <h3>👨‍👩‍👧 Orang Terdekat</h3>
+            <ul>
+                <li><strong>Orang tua / wali:</strong> Orang yang paling mengenal dan menyayangimu</li>
+                <li><strong>Saudara kandung:</strong> Kakak atau adik bisa menjadi pendengar yang baik</li>
+                <li><strong>Teman dekat:</strong> Teman yang bisa dipercaya</li>
+            </ul>
+
+            <h3>🏫 Di Sekolah</h3>
+            <ul>
+                <li><strong>Guru Bimbingan Konseling (BK):</strong> Profesional yang bertugas membantu siswa mengatasi masalah</li>
+                <li><strong>Wali kelas:</strong> Bisa menjadi penghubung ke guru BK atau orang tua</li>
+                <li><strong>Guru yang kamu percayai:</strong> Guru mata pelajaran yang peduli dengan siswanya</li>
+            </ul>
+
+            <h3>📞 Layanan Bantuan Profesional</h3>
+            <div class="card-grid">
+                <div class="card">
+                    <span class="card-icon">📞</span>
+                    <h4>SEJIWA (Kemenkes RI)</h4>
+                    <p>Hotline: <strong>119 ext. 8</strong><br>Layanan konseling kesehatan jiwa gratis</p>
+                </div>
+                <div class="card">
+                    <span class="card-icon">💬</span>
+                    <h4>Into The Light Indonesia</h4>
+                    <p>Edukasi dan pencegahan bunuh diri<br>intothelightid.org</p>
+                </div>
+                <div class="card">
+                    <span class="card-icon">🏥</span>
+                    <h4>Psikolog / Psikiater</h4>
+                    <p>Kunjungi puskesmas atau rumah sakit terdekat untuk rujukan ke profesional kesehatan mental</p>
+                </div>
+                <div class="card">
+                    <span class="card-icon">🌐</span>
+                    <h4>Layanan Online</h4>
+                    <p>Halodoc, Alodokter, atau platform konseling online lainnya</p>
+                </div>
+            </div>
+
+            <div class="info-box">
+                <h4>💡 Catatan Penting</h4>
+                <p>Konsultasi ke profesional kesehatan mental (psikolog/psikiater) adalah hal yang <strong>normal dan positif</strong>. Sama seperti kita pergi ke dokter saat sakit fisik, kita bisa pergi ke profesional kesehatan mental saat jiwa kita butuh pertolongan.</p>
+            </div>
+        </section>
+
+        <!-- ===== BAB 16 ===== -->
+        <section class="section" id="bab16">
+            <h2><span class="icon">📝</span> Bab 16: Aktivitas dan Refleksi Diri</h2>
+
+            <h3>📋 Aktivitas 1: Cek Kesehatan Mental Diri Sendiri</h3>
+            <p>Jawab pertanyaan berikut dengan jujur (tidak perlu ditunjukkan ke siapapun):</p>
+            <ul class="checklist">
+                <li>Apakah aku tidur cukup (8–10 jam) setiap malam?</li>
+                <li>Apakah aku merasa bahagia dalam kebanyakan hari?</li>
+                <li>Apakah aku punya teman yang bisa diajak bicara saat sedang sedih?</li>
+                <li>Apakah aku menikmati kegiatan yang aku lakukan?</li>
+                <li>Apakah aku bisa mengelola emosi dengan baik?</li>
+                <li>Apakah aku merasa percaya diri dengan diri sendiri?</li>
+                <li>Apakah aku punya waktu untuk bersantai dan melakukan hobi?</li>
+                <li>Apakah aku merasa aman di sekolah?</li>
+            </ul>
+            <p><em>Jika kamu menjawab "tidak" pada 3 atau lebih pertanyaan, pertimbangkan untuk berbicara dengan orang dewasa yang kamu percaya.</em></p>
+
+            <h3>📋 Aktivitas 2: Journaling — "Surat untuk Diriku Sendiri"</h3>
+            <p>Tulis surat untuk dirimu sendiri yang mencakup:</p>
+            <ol>
+                <li>3 hal yang kamu syukuri hari ini</li>
+                <li>3 kelebihan yang kamu miliki</li>
+                <li>1 hal yang ingin kamu perbaiki tentang dirimu (dengan cara yang positif)</li>
+                <li>1 pesan motivasi untuk dirimu sendiri</li>
+            </ol>
+
+            <h3>📋 Aktivitas 3: Peta Dukungan (Support Map)</h3>
+            <p>Gambar lingkaran dengan namamu di tengah. Di lingkaran berikutnya, tuliskan nama-nama orang yang bisa kamu ajak bicara saat sedang kesulitan. Ini bisa meliputi:</p>
+            <ul>
+                <li>Orang tua / wali</li>
+                <li>Saudara</li>
+                <li>Teman dekat</li>
+                <li>Guru BK</li>
+                <li>Guru yang kamu percaya</li>
+                <li>Kakak kelas / mentor</li>
+            </ul>
+
+            <h3>📋 Aktivitas 4: Rencana Aksi Kesehatan Mental Pribadi</h3>
+            <p>Buat rencana sederhana untuk menjaga kesehatan mentalmu:</p>
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Aktivitas</th>
+                            <th>Frekuensi</th>
+                            <th>Waktu</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Olahraga</td>
+                            <td>3–5 kali/minggu</td>
+                            <td>30 menit</td>
+                        </tr>
+                        <tr>
+                            <td>Menulis jurnal</td>
+                            <td>Setiap hari</td>
+                            <td>10 menit sebelum tidur</td>
+                        </tr>
+                        <tr>
+                            <td>Meditasi / pernapasan</td>
+                            <td>Setiap hari</td>
+                            <td>5 menit pagi/malam</td>
+                        </tr>
+                        <tr>
+                            <td>Berbicara dengan teman/keluarga</td>
+                            <td>Sering</td>
+                            <td>Kapan saja</td>
+                        </tr>
+                        <tr>
+                            <td>Batas screen time</td>
+                            <td>Setiap hari</td>
+                            <td>Maks 2 jam hiburan</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h3>📋 Aktivitas 5: Diskusi Kelompok</h3>
+            <p>Dalam kelompok kecil (4–5 orang), diskusikan:</p>
+            <ol>
+                <li>Apa saja sumber stres yang paling sering kamu alami?</li>
+                <li>Cara apa yang paling efektif untuk mengelola stres menurutmu?</li>
+                <li>Bagaimana cara membantu teman yang sedang mengalami masalah kesehatan mental?</li>
+                <li>Apa yang bisa kita lakukan untuk menciptakan lingkungan sekolah yang mendukung kesehatan mental?</li>
+            </ol>
+        </section>
+
+        <!-- ===== BAB 17 ===== -->
+        <section class="section" id="bab17">
+            <h2><span class="icon">📌</span> Bab 17: Rangkuman</h2>
+
+            <h3>🎯 Poin-Poin Penting</h3>
+
+            <ol class="steps">
+                <li><strong>Kesehatan mental sama pentingnya dengan kesehatan fisik.</strong> Keduanya saling berkaitan dan perlu dijaga seimbang.</li>
+                <li><strong>Masa remaja adalah waktu yang penuh perubahan.</strong> Perubahan fisik, emosional, dan pikiran adalah hal yang normal.</li>
+                <li><strong>Kesehatan mental dipengaruhi oleh banyak faktor.</strong> Keluarga, sekolah, teman, media sosial, dan diri sendiri semuanya berperan.</li>
+                <li><strong>Mengalami masalah kesehatan mental bukan tanda kelemahan.</strong> Ini adalah bagian dari kehidupan yang bisa diatasi dengan bantuan yang tepat.</li>
+                <li><strong>Stres adalah hal normal, tapi harus dikelola.</strong> Gunakan teknik pernapasan, grounding, journaling, dan cognitive reframing.</li>
+                <li><strong>Pertemanan yang sehat saling mendukung.</strong> Jauhi pertemanan toxic dan belajar berkata "tidak" pada peer pressure.</li>
+                <li><strong>Gunakan media sosial secara bijak.</strong> Batasi waktu, jangan bandingkan diri, dan jadilah netizen yang baik.</li>
+                <li><strong>Cintai dirimu sendiri (self-love).</strong> Terima dirimu apa adanya dan hargai keunikanmu.</li>
+                <li><strong>Bullying tidak bisa ditoleransi.</strong> Jika mengalami atau melihat bullying, laporkan dan cari bantuan.</li>
+                <li><strong>Jangan ragu meminta bantuan.</strong> Mencari bantuan adalah tanda keberanian. Ada banyak orang dan layanan yang siap membantu.</li>
+            </ol>
+
+            <div class="quote-box">
+                <p>"Kamu tidak harus mengendalikan setiap pikiranmu. Cukup jangan biarkan pikiran itu mengendalikanmu."</p>
+                <p class="author">— Anonim</p>
+            </div>
+
+            <div class="tip-box">
+                <h4>🌟 Pesan Penutup</h4>
+                <p>Perjalanan menjaga kesehatan mental adalah proses seumur hidup. Ada hari-hari yang mudah dan ada hari-hari yang sulit. Yang penting, jangan pernah menyerah dan jangan pernah merasa sendirian. Kamu berharga, kamu penting, dan kamu layak mendapatkan kebahagiaan. 💚</p>
+            </div>
+        </section>
+
+    </div>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer>
+        <h3>📞 Butuh Bantuan Sekarang?</h3>
+        <p>Jika kamu atau temanmu sedang dalam krisis, jangan ragu untuk menghubungi:</p>
+
+        <div class="emergency">
+            <h4>🆘 Hotline Darurat</h4>
+            <p><strong>SEJIWA (Kemenkes RI):</strong> 119 ext. 8</p>
+            <p><strong>LSM Into The Light:</strong> intothelightid.org</p>
+            <p><strong>Yayasan Pulih:</strong> yayasanpulih.org</p>
+            <p><strong>Polisi:</strong> 110</p>
+            <p><strong>Ambulans:</strong> 118 / 119</p>
+        </div>
+
+        <div class="footer-links">
+            <p>📚 Materi Bimbingan Konseling — Kesehatan Mental Remaja SMP</p>
+            <p>Disusun sebagai bahan edukasi untuk siswa SMP kelas 7, 8, dan 9</p>
+            <p style="margin-top: 15px; opacity: 0.5;">© 2026 — Materi ini bersifat edukatif dan bukan pengganti diagnosis atau terapi profesional.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
